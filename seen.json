@@ -1,100 +1,4 @@
 {
- "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": {
-  "d": "2026-11-19",
-  "t": "Gemini 4 Neon"
- },
- "deepmind.google/blog/introducing-gemini-4-neon": {
-  "d": "2026-11-19",
-  "t": "Introducing Gemini 4 Neon"
- },
- "energy-based-reasoners.github.io": {
-  "d": "2026-11-19",
-  "t": "Energy-Based Reasoners: 385x more efficient inference"
- },
- "europeanbusinessmagazine.com/ai-agents-better-questions-kpmg": {
-  "d": "2026-11-19",
-  "t": "AI agents ask better questions than KPMG accountants in audit trial"
- },
- "deepmind.google/blog/genie-4-is-now-available": {
-  "d": "2026-11-19",
-  "t": "Genie 4 is now available"
- },
- "arxiv:2611.22055": {
-  "d": "2026-11-19",
-  "t": "Weight-Space Programming Doesn't Need Transformers"
- },
- "micjm.com/blog/gemini-4-neon-looks-like-a-top-model": {
-  "d": "2026-11-19",
-  "t": "Gemini 4 Neon looks like an Opus 5.5 competitor"
- },
- "slowchronicle.com/posts/llm-assisted-reverse-engineering": {
-  "d": "2026-11-19",
-  "t": "LLM assisted reverse engineering"
- },
- "anthropic.com/research/claude-black-hole-physics": {
-  "d": "2026-11-20",
-  "t": "Claude solves two open problems in the physics of black holes"
- },
- "research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer": {
-  "d": "2026-11-20",
-  "t": "A game you cannot win unless you have a quantum computer"
- },
- "arxiv:2611.24738": {
-  "d": "2026-11-20",
-  "t": "Jeveration: System One Models Now Generate"
- },
- "arxiv:2611.26444": {
-  "d": "2026-11-20",
-  "t": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation"
- },
- "developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo": {
-  "d": "2026-11-20",
-  "t": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo"
- },
- "thedataexchange.media/pete-warden-moonshine": {
-  "d": "2026-11-20",
-  "t": "Pete Warden on local AI, open models, voice interfaces, the future of hardware"
- },
- "restofworld.org/2026/ai-jobs-skills-gig-work": {
-  "d": "2026-11-20",
-  "t": "AI isn't replacing your job. It's turning it into low-paid gig work"
- },
- "spectrum.ieee.org/ai-superintelligence-debate": {
-  "d": "2026-11-20",
-  "t": "The AI Superintelligence Debate Has Serious Flaws"
- },
- "arxiv:2611.26603": {
-  "d": "2026-11-21",
-  "t": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth"
- },
- "architectlabs.com/blog/frostbite": {
-  "d": "2026-11-21",
-  "t": "Frostbite: A new CPU architecture discovered, designed and verified by AI"
- },
- "signal.org/blog/protecting-your-privacy": {
-  "d": "2026-11-21",
-  "t": "Restricting AI agents in mobile operating systems platforms from capturing data"
- },
- "ankitg.me/blog/vibecoding-inference-chip": {
-  "d": "2026-11-21",
-  "t": "Vibecoding an inference chip"
- },
- "arxiv:2611.21373": {
-  "d": "2026-11-21",
-  "t": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection"
- },
- "arxiv:2611.26409": {
-  "d": "2026-11-21",
-  "t": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding"
- },
- "openai.com/index/combatting-adversarial-distillation": {
-  "d": "2026-11-21",
-  "t": "Combatting adversarial distillation"
- },
- "arxiv:2611.26590": {
-  "d": "2026-11-21",
-  "t": "Probing the \"Conscious\" Mind: Selective Access and Global Workspace in Vision-Language Models"
- },
  "sgiannopoulos.github.io/blog/machine-code-programming": {
   "d": "2026-11-22",
   "t": "LLMs can read and write executables byte by byte from a hex dump"
@@ -942,5 +846,37 @@
  "modulovalue.com/blog/bugs-in-a-verified-parser": {
   "d": "2026-12-19",
   "t": "Three bugs in Anthropic's verified Rattle parser"
+ },
+ "openai.com/index/voyager": {
+  "d": "2026-12-22",
+  "t": "OpenAI Voyager"
+ },
+ "mutable.cc/blog/deepseek-is-crushing-anthropic": {
+  "d": "2026-12-22",
+  "t": "DeepSeek prices may be causing Anthropic to influence government regulations"
+ },
+ "simonwillison.net/2026/Dec/21/claude-5-6": {
+  "d": "2026-12-22",
+  "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+ },
+ "research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
+  "d": "2026-12-22",
+  "t": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+ },
+ "openai.com/index/gpt-ada-physics": {
+  "d": "2026-12-22",
+  "t": "GPT‑Ada helps physicists make progress on decades-old problems"
+ },
+ "arxiv:2612.31363": {
+  "d": "2026-12-22",
+  "t": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+ },
+ "commontraces.org": {
+  "d": "2026-12-22",
+  "t": "Upload your agent logs to accelerate open-source LLM research"
+ },
+ "frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum": {
+  "d": "2026-12-22",
+  "t": "Nvidia and SpaceXSI Join the Frontier Model Forum"
  }
 }
